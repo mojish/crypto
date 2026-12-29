@@ -21,7 +21,7 @@ feedback.
 
 ## cert-manager ACME fork
 
-An ACME client configured with an explicit `RetryBackoff` can retry unexpected
+An ACME client configured with an explicit `RetryPostAsGet405` can retry unexpected
 HTTP 405 responses without an ACME problem on POST-as-GET requests, such
 as Order and authorization reads. The callback controls the number and timing
 of attempts.
